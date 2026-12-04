@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e457c-skill-card-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e457c-skill-card-2026-11-28/",
+   "decision_id": "fd_6dd424540c504fe38e527fbe",
+   "ip_flagged": 0,
+   "merkle_root": "a49546ade8e8789f6c7f7214be219c41993c1fca146572f1a6ee5d40910afa3e",
+   "seal_label": "OMEGA-000000729",
+   "seal_number": 729,
+   "sealed_at": "2026-11-28T13:05:29Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e457c_offline.py: exit 0 \u00b7 37/37 checks passed"
+  }
+ }
+}

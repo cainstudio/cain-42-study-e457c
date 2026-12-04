@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e457c-skill-card-2026-11-28",
+  "seal": "OMEGA-000000729",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-28T13:05:29Z",
+  "sealed_merkle_root": "a49546ade8e8789f6c7f7214be219c41993c1fca146572f1a6ee5d40910afa3e",
+  "root_matches": true,
+  "study_verdict": "SKILL_CARD_TRANSFER_SUPPORTED"
+ }
+]
